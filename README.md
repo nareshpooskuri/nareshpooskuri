@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Naresh Pooskuri
 
-<!--
-**nareshpooskuri/nareshpooskuri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Engineer with 5+ years of experience building data pipelines and analytics solutions across AWS, Azure, and GCP.
 
-Here are some ideas to get you started:
+## Core Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Languages & Processing:** Python, SQL, PySpark
+- **Data Platforms:** Databricks, Azure Data Factory, Azure Synapse, Snowflake, BigQuery
+- **Cloud:** AWS, Azure, GCP
+- **Architecture:** Medallion architecture
+
+## Education
+
+- MA in IT Management, Webster University
+
+## Certifications
+
+- AWS Certified Cloud Practitioner
+- Databricks Certified Associate Developer for Apache Spark
+- Microsoft Certified: Azure Data Engineer Associate
+
+## Connect
+
+- LinkedIn: https://linkedin.com/in/naresh-pooskuri-202357200
+- Location: Maryland Heights, MO

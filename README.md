@@ -46,4 +46,4 @@ AWS · Azure · GCP
 ## Connect
 
 - LinkedIn: https://linkedin.com/in/naresh-pooskuri-202357200
-- Location: Maryland Heights, MO
+- Resume: [Naresh_Pooskuri_Resume.docx](https://github.com/nareshpooskuri/nareshpooskuri/blob/main/Naresh_Pooskuri_Resume.docx)
